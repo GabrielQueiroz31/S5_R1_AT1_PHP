@@ -51,4 +51,4 @@ http://localhost/index.php
 
 ## Autor
 
-Gabriel Gomes
+Gabriel Gomes de Queiroz
